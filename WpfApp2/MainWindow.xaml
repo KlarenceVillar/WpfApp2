@@ -1,0 +1,97 @@
+﻿<Window x:Class="Demo.Layout.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Demo.Layout"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Window.Resources>
+        <Style TargetType="Button">
+            <Setter Property="Margin" Value="2"></Setter>
+            <Setter Property="HorizontalAlignment" Value="Left"></Setter>
+            <Setter Property="Padding" Value="3"></Setter>
+            <Setter Property="Background" Value="Transparent"></Setter>
+            <Setter Property="BorderThickness" Value="0"></Setter>
+            <Setter Property="Foreground" Value="White"></Setter>
+            <Setter Property="FontSize" Value="10"></Setter>
+            <Setter Property="Margin" Value="30,2,2,2"></Setter>
+        </Style>
+    </Window.Resources>
+    <DockPanel>
+        <Grid DockPanel.Dock="Left" Background="#FF343A3F">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="40"></RowDefinition>
+                <RowDefinition Height="*"></RowDefinition>
+            </Grid.RowDefinitions>
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition></ColumnDefinition>
+                    <ColumnDefinition></ColumnDefinition>
+                </Grid.ColumnDefinitions>
+                <Image  Margin="5" Source="/uac_logo.png"></Image>
+                <TextBlock Grid.Column="1" Foreground="White" Text="UAC Intergrated System" VerticalAlignment="Center"></TextBlock>
+            </Grid>
+            <Grid Grid.Row="1">
+                <StackPanel>
+                    <Label Foreground="White" FontWeight="Bold" Content="Registrar Module"></Label>
+                    <Button Content="Student"></Button>
+                    <Button Content="Section"></Button>
+                    <Button Content="Grades Encoding"></Button>
+                    <Button Content="Subject"></Button>
+                    <Button Content="Reports"></Button>
+                    <Button Content="Maintainance"></Button>
+                    <Button Content="Announcements"></Button>
+                    <Button Content="Survey"></Button>
+                </StackPanel>
+            </Grid>
+        </Grid>
+        <Grid DockPanel.Dock="Top" Height="40" Background="#FFFFC107">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="40"></ColumnDefinition>
+                <ColumnDefinition></ColumnDefinition>
+                <ColumnDefinition Width="40" ></ColumnDefinition>
+            </Grid.ColumnDefinitions>
+            <TextBlock></TextBlock>
+            <TextBlock VerticalAlignment="Center" HorizontalAlignment="Right" 
+            Grid.Column="1" Text="Klarence Villar"></TextBlock>
+            <Image Source="/burger-bar.png" Margin="8"></Image>
+            <Image Source="/gears.png" Margin="8" Grid.Column="2"></Image>
+        </Grid>
+        <Grid>
+            <Grid.Background>
+                <ImageBrush ImageSource="/uac_logo.png" Stretch="Uniform" Opacity="0.2"></ImageBrush>
+            </Grid.Background>
+        </Grid>
+        <Grid>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition></ColumnDefinition>
+                <ColumnDefinition></ColumnDefinition>
+                <ColumnDefinition></ColumnDefinition>
+            </Grid.ColumnDefinitions>
+            <Grid.RowDefinitions>
+                <RowDefinition></RowDefinition>
+                <RowDefinition></RowDefinition>
+                <RowDefinition></RowDefinition>
+                <RowDefinition></RowDefinition>
+                <RowDefinition></RowDefinition>
+            </Grid.RowDefinitions>
+            <TextBlock Text="Statistic 2026-20207"></TextBlock>
+            <TextBlock Grid.Column="1" Text="Last 3 Days Application"></TextBlock>
+            <TextBlock Grid.Column="2" Text="For Your Interview"></TextBlock>
+
+            <TextBlock Grid.Row="1" Text="117"></TextBlock>
+            <TextBlock Grid.Row="2" Text="2"></TextBlock>
+            <TextBlock Grid.Row="3" Text="17"></TextBlock>
+            <TextBlock Grid.Row="4" Text="3"></TextBlock>
+            <TextBlock Grid.Row="5"/>
+
+            <TextBlock Grid.Column="1" Grid.Row="1" Text="1"></TextBlock>
+            <TextBlock Grid.Column="1" Grid.Row="2" Text="6"></TextBlock>
+            <TextBlock Grid.Column="1" Grid.Row="3" Text="1"></TextBlock>
+            <TextBlock Grid.Column="1" Grid.Row="4" Text="0"></TextBlock>
+
+            <TextBlock Grid.Column="2" Grid.Row="1" Text="0" Background="Red"></TextBlock>
+        </Grid>
+    </DockPanel>
+</Window>
